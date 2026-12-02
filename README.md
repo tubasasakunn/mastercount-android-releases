@@ -12,7 +12,9 @@
 2. Androidに確認された場合は、APKを開いたブラウザやファイルアプリからのインストールを許可します。
 3. mastercountを開き、LINEでログインして表示名を設定します。
 
-64ビット版Android 9以上、LINEアカウント、更新済みのAndroid System WebViewが必要です。x86_64端末・エミュレーターには `mastercount-universal.apk` を使えます。更新時はアプリを削除せず、新しいAPKを上書きインストールしてください。
+64ビット版Android 9以上、LINEアカウント、更新済みのAndroid System WebViewが必要です。x86_64端末・エミュレーターには `mastercount-universal.apk` を使えます。
+
+1.1.1は[旧版1.0.0](https://github.com/tubasasakunn/mastercount-android-releases/releases/tag/v1.0.0)と並べてインストールできます。同じLINEアカウントでログインすると同期済みのカウントを使えます。旧版の端末内データやウィジェットは旧版に残ります。1.1.1以降は、同じ署名のAPKを上書きして更新できます。
 
 ## ウィジェット
 
